@@ -14,8 +14,7 @@
 |---|---|---|---|---|
 | 2026-12-18 13:48 | juste  push partager les fichiers de départ | 8b99faa |  | Lara a pullé le projet |
 | 2026-12-18 15:18 | T1 : route `POST /reserver`, enregistrement avec montant 0, message de succès ou d'erreur |4ca59a6 | N1-09, N1-17 (la réservation acceptée apparaît dans la liste) | Relu par Lara : il a vu que j'avais mis index.T1 dans etapes
-| 2026-12-18 14:20 | T2 : R1 (nom, couverts, menu) et R2 (dates, durée) | e0a8b48 | N1-01 à N1-14 | Relu par Lara, qui a testé N1-11. |
-| 2026-12-18 14:38 | T2 (correction) : date inexistante refusée | d1e84c6 | N1-11 | Miora a refait N1-11 et N1-10 : refusés avec R2 |
+| 2026-12-18 16:18 | T2 (correction) : date inexistante refusée | 49ad9a3 | N1-11 | Miora a refait N1-11 et N1-10 : refusés avec R2 |
 | 2026-12-18 14:42 | T4 : jeux d'essai du niveau 1 sur le code de Miora (R3 et R4) | 5a0c9e7 | N1-15 à N1-24 : tout réussi sauf N1-22 (refusé à tort) | J'ai expliqué le problème à Miora : les réservations annulées étaient comptées. Elle a corrigé en 71d3e8a (voir son journal). |
 | 2026-12-21 14:50 | Journal du niveau 1 et étiquette `niveau-1` | e2c58a4 | N1-01 à N1-24 : les 24 cas réussis après correction | Étiquette posée sur ce commit et poussée |
 | 2026-12-21 15:10 | T6 : route `POST /annuler/@id` et R8 (trois paliers, statut, refus) | 6d9e0b2 | N2-10 à N2-16, N2-18, N2-19 | Relu par Miora : elle a testé N2-17 (réservation déjà commencée) : l'annulation était acceptée. |
