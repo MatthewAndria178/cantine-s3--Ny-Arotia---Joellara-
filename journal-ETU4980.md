@@ -1,12 +1,12 @@
-# Journal de travail : ETU1057
+# Journal de travail : ETU4980
 
 > **Exemple fictif**, rempli pour montrer le niveau attendu. Les noms, les numéros et les hash sont inventés.
 
-- **Nom et prénom** : Andrianaivo Miora
-- **Numéro d'étudiant** : ETU1057
+- **Nom et prénom** : RAKOTOMAHANDRY Joellara
+- **Numéro d'étudiant** : ETU4980
 - **Rôle dans le binôme** : B
-- **Dépôt** : https://github.com/tahina-r/cantine-s3-rakotoarisoa-andrianaivo
-- **Binôme** : Rakotoarisoa Tahina (ETU1042)
+- **Dépôt** : https://github.com/MatthewAndria178/cantine.git
+- **Binôme** : Andriamintantsoa ny arotia matthew(ETU4663)
 
 ## Journal des tâches
 
