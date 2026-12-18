@@ -4,8 +4,8 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | ANDRIAMITANTSOA Ny Arotia Matthew| ETU4663 | MatthewAndria178|
+| Étudiant B | RAKOTOMAHANDRY Joellara| ETU4980 | rakotomahandryjoellara93-tech|
 
 Adresse du dépôt public : 
 

@@ -12,7 +12,7 @@
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026-12-21 13:40 | Clone du dépôt, `composer install`, `php bin/init-db.php`, page affichée | 3e7a1b0 | Page d'accueil affichée | Lecture du premier commit « Projet de départ » en ligne avec Tahina |
+| 2026-12-21 14:0 | ajout de la dossier vendor avec  ses contenu  | 8a958f2 | Page d'accueil affichée | ny aro pull |
 | 2026-12-21 14:09 | Relecture de T1 de Tahina (route de réservation) | 9c41f2d | N1-09, N1-17 | J'ai signalé `date('Y-m-d')` : la date du jour doit venir du formulaire. Corrigé par Tahina. |
 | 2026-12-21 14:30 | T3 : R3 (délai de 2 jours) et R4 (disponibilité jour par jour), fichier `src/Disponibilite.php` | 5fa09c3 | N1-15, N1-16, N1-17, N1-18, N1-19, N1-20, N1-21 | Relu par Tahina : elle a testé N1-22, qui a échoué |
 | 2026-12-21 14:37 | Relecture de T2 de Tahina (R1 et R2) | b82d7e5 | N1-11 : `2026-02-30` accepté à tort | Remarque transmise à Tahina, corrigée en d1e84c6 |
