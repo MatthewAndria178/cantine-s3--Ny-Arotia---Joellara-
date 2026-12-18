@@ -56,9 +56,13 @@ Flight::route('POST /reserver', function () {
         'date_fin' => (string) ($donnees['date_fin'] ?? ''),
     ];
 
-    // T2 : R1 et R2 viendront ici (Validation::controler)
-    // T3 : R3 et R4 viendront ici (Disponibilite)
-    $erreur = null;
+        // T3 : R3 puis R4
+    if ($erreur === null) {
+        $erreur = Disponibilite::delai($dateJour, $saisie['date_debut']);
+    }
+    if ($erreur === null) {
+        $erreur = Disponibilite::places($pdo, (int) $saisie['couverts'], $saisie['date_debut'], $saisie['date_fin']);
+    }
     if ($erreur !== null) {
         afficher($erreur, 'erreur', $saisie, $dateJour);
 
