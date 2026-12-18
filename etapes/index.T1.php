@@ -57,7 +57,9 @@ Flight::route('POST /reserver', function () {
     ];
 
     // T2 : R1 et R2 viendront ici (Validation::controler)
+
     // T3 : R3 et R4 viendront ici (Disponibilite)
+    
     $erreur = null;
     if ($erreur !== null) {
         afficher($erreur, 'erreur', $saisie, $dateJour);

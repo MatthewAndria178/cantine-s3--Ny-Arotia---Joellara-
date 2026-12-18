@@ -13,8 +13,8 @@
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-21 14:0 | ajout de la dossier vendor avec  ses contenu  | 8a958f2 | Page d'accueil affichée | ny aro pull |
-| 2026-12-21 14:09 | Relecture de T1 de Tahina (route de réservation) | 9c41f2d | N1-09, N1-17 | J'ai signalé `date('Y-m-d')` : la date du jour doit venir du formulaire. Corrigé par Tahina. |
-| 2026-12-21 14:30 | T3 : R3 (délai de 2 jours) et R4 (disponibilité jour par jour), fichier `src/Disponibilite.php` | 5fa09c3 | N1-15, N1-16, N1-17, N1-18, N1-19, N1-20, N1-21 | Relu par Tahina : elle a testé N1-22, qui a échoué |
+| 2026-12-21 15:20 | T3 (partie 1) : fichier src/Disponibilite.php (R3 délai, R4 disponibilité) | d649073 | laisse vide pour l'instant, la règle n'est pas encore branchée |  |
+| 2026-12-21 15:20 | T3 : R3 (délai de 2 jours) et R4 (disponibilité jour par jour), fichier `src/Disponibilite.php` | 5fa09c3 | N1-15, N1-16, N1-17, N1-18, N1-19, N1-20, N1-21 | Relu par Tahina : elle a testé N1-22, qui a échoué |
 | 2026-12-21 14:37 | Relecture de T2 de Tahina (R1 et R2) | b82d7e5 | N1-11 : `2026-02-30` accepté à tort | Remarque transmise à Tahina, corrigée en d1e84c6 |
 | 2026-12-21 14:46 | T3 (correction) : les réservations annulées ne comptent plus dans R4 | 71d3e8a | N1-22, N1-18, N1-19 | Tahina a rejoué N1-18 à N1-24 : tous OK |
 | 2026-12-21 14:48 | T4 : jeux d'essai de R1 et R2 sur le code de Tahina | e2c58a4 | N1-01 à N1-14 | Tout réussi après la correction de la date inexistante |
